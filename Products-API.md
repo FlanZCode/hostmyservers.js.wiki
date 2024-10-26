@@ -2,7 +2,7 @@ Each method corresponds to products detail or action you can perform.
 
 ## Example Usage
 ```js
-import { HMSClient } from 'hostmyservers.js';
+const { HMSClient } = require('hostmyservers.js');
 const apiKey = 'api-key'
 const productId = 'product-id'
 
