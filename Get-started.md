@@ -6,6 +6,7 @@ npm install hostmyservers.js@latest
 ```
 
 2. **Use:**
+
 JavaScript:
 ```js
 const { HMSClient } = require('hostmyservers.js');
