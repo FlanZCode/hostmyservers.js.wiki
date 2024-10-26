@@ -6,7 +6,14 @@ npm install hostmyservers.js@latest
 ```
 
 2. **Use:**
+JavaScript:
 ```js
-const { hmsClient } = require('hostmyservers.js')
-const client = new hmsClient(apiKey)
+const { HMSClient } = require('hostmyservers.js');
+const client = new HMSClient(apiKey);
+```
+
+TypeScript:
+```ts
+import { HMSClient } = 'hostmyservers.js';
+const client = new HMSClient(apiKey);
 ```
