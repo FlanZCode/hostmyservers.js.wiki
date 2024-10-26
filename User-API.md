@@ -1,4 +1,3 @@
-# User API
 Each method corresponds to a user detail or action you can perform.
 
 ## Example Usage
