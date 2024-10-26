@@ -1,1 +1,1 @@
-Created by FlanZCode, this is under MIT license
+Created by FlanZCode, [this project is under MIT license](https://github.com/FlanZCode/hostmyservers.js/blob/master/LICENSE).
