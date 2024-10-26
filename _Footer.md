@@ -1,1 +1,1 @@
-Created by FlanZCode, this is under MIT lisence
+Created by FlanZCode, this is under MIT license
