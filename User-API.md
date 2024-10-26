@@ -1,8 +1,9 @@
 Each method corresponds to a user detail or action you can perform.
 
 ## Example Usage
-```js
+```ts
 import { hmsClient } from 'hostmyservers.js';
+
 const client = new hmsClient(apiKey);
 
 client.user.getLastName()
