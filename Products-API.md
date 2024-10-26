@@ -15,7 +15,7 @@ client.products.getProductById(productId)
 
 ## Products Methods
 ### /products
-* `getProductsList` => Returns list of your products.
+* `getList` => Returns list of your products.
 * `getProductById` => Returns information of a specific product **(Require: Id)**
 * `getId` => Return the ID of a specific product **(Require: Id)**
 * `getOfferId` => Return the offer ID of a specific product **(Require: Id)**
