@@ -2,9 +2,9 @@ Each method corresponds to a user detail or action you can perform.
 
 ## Example Usage
 ```ts
-import { hmsClient } from 'hostmyservers.js';
+const { HMSClient } = require('hostmyservers.js');
 
-const client = new hmsClient(apiKey);
+const client = new HMSClient(apiKey);
 
 client.user.getLastName()
   .then(data => console.log(data))
